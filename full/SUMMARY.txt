@@ -1,0 +1,51 @@
+FULL RUN SUMMARY  (mode=full, device=cuda, model=microsoft/codebert-base, elapsed this session 36 min)
+
+Counts:
+version       tag  promise_classes  promise_defective  matched  matched_defective
+    1.5   rel/1.5              293                 32      292                 32
+    1.6 rel/1.6.0              351                 92      350                 92
+    1.7 rel/1.7.0              745                166      741                166
+
+Token counts:
+         files  over_510  median_tokens  p90_tokens  max_tokens  share_over_510
+version                                                                        
+1.5        292       136          429.5      2332.4       10134           0.466
+1.6        350       173          487.0      2749.4       10124           0.494
+1.7        741       364          498.0      2489.0       13362           0.491
+
+Near-duplicates among the 741 test classes: identical (>=1.0): 107 (14.4%); >=0.95: 142 (19.2%); >=0.90: 175 (23.6%); new in 1.7 (no earlier class): 391 (52.8%). Without near-duplicates (>=0.95): 599 files, 149 defective.
+
+Stage 1 (best first):
+   lr  epoch  val_mcc  val_pr_auc  val_roc_auc  val_f1  val_share_predicted_defective
+1e-05      4    0.403       0.593        0.828   0.524                          0.189
+1e-05      5    0.394       0.594        0.830   0.514                          0.183
+2e-05      5    0.362       0.605        0.834   0.404                          0.131
+2e-05      4    0.349       0.601        0.831   0.420                          0.191
+2e-05      3    0.322       0.603        0.838   0.389                          0.112
+1e-05      3    0.285       0.584        0.826   0.349                          0.125
+-> Stage 2 uses learning rate 1e-05, 4 epoch(s);  collapse in all Stage 1 runs: False
+
+Stage 2 (all test files):
+ seed  precision  recall    f1  accuracy  roc_auc  pr_auc   mcc  tn  fp  fn  tp
+    0      0.458   0.729 0.563     0.746    0.799   0.537 0.418 432 143  45 121
+    1      0.441   0.771 0.561     0.730    0.804   0.513 0.418 413 162  38 128
+    2      0.422   0.813 0.556     0.709    0.801   0.540 0.414 390 185  31 135
+    3      0.446   0.693 0.542     0.738    0.796   0.524 0.389 432 143  51 115
+    4      0.470   0.669 0.552     0.757    0.791   0.499 0.404 450 125  55 111
+
+Trivial predictors:
+           predictor  accuracy  precision  recall    f1  mcc
+always non-defective     0.776      0.000     0.0 0.000  0.0
+    always defective     0.224      0.224     1.0 0.366  0.0
+
+Reference model seed 2; SHAP files explained 40 of 40 planned; shortfalls: none; max_evals=4000
+Mean SHAP seconds per file: 28
+SHAP additivity check, largest |base + sum of attributions - model output| = 0.0000
+Rule-based enrichment ratio: 1.26
+Top-3 lines under sum vs mean aggregation: mean overlap 0.75 of 3 lines
+Deletion test:
+      drop_top  drop_random  share_files_top_gt_random  files  wilcoxon_p_top_greater_than_random_exploratory
+k                                                                                                            
+0.05     0.141        0.005                       0.98     40                                             0.0
+0.10     0.188        0.018                       1.00     40                                             0.0
+0.20     0.245        0.050                       1.00     40                                             0.0

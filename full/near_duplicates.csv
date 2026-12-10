@@ -1,0 +1,7 @@
+measure,files,share
+identical (>=1.0),107,0.14439946018893388
+>=0.95,142,0.19163292847503374
+>=0.90,175,0.23616734143049933
+new in 1.7 (no earlier class),391,0.5276653171390013
+without near-duplicates >=0.95: files,599,0.8083670715249662
+without near-duplicates >=0.95: defective,149,

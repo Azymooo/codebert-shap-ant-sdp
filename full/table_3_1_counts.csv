@@ -1,0 +1,4 @@
+version,tag,promise_classes,promise_defective,matched,matched_defective,unmatched
+1.5,rel/1.5,293,32,292,32,org.apache.tools.mail.MailPrintStream
+1.6,rel/1.6.0,351,92,350,92,org.apache.tools.mail.MailPrintStream
+1.7,rel/1.7.0,745,166,741,166,org.apache.tools.ant.taskdefs.optional.jlink.ConstantPool;org.apache.tools.ant.taskdefs.optional.junit.ArrayEnumeration;org.apache.tools.ant.taskdefs.optional.junit.CompoundEnumeration;org.apache.tools.mail.MailPrintStream

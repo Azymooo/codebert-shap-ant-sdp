@@ -1,0 +1,4 @@
+k,drop_top,drop_random,share_files_top_gt_random,files,wilcoxon_p_top_greater_than_random_exploratory
+0.05,0.141,0.005,0.98,40,0.0
+0.1,0.188,0.018,1.0,40,0.0
+0.2,0.245,0.05,1.0,40,0.0

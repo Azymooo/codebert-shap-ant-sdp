@@ -1,0 +1,45 @@
+{
+ "mode": "full",
+ "cfg": {
+  "lrs": [
+   1e-05,
+   2e-05,
+   5e-05
+  ],
+  "seeds1": [
+   0,
+   1,
+   2
+  ],
+  "seeds2": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "epochs_max": 5,
+  "shap_per_type": 10,
+  "max_evals": 4000,
+  "k_draws": 10,
+  "shap_budget_min": 180
+ },
+ "lrs": [
+  1e-05,
+  2e-05,
+  5e-05
+ ],
+ "wd": 0.01,
+ "micro": 8,
+ "accum": 2,
+ "warmup": 0.1,
+ "thresh": 0.5,
+ "tags": {
+  "1.5": "rel/1.5",
+  "1.6": "rel/1.6.0",
+  "1.7": "rel/1.7.0"
+ },
+ "model": "microsoft/codebert-base",
+ "torch": "2.14.1+cu130",
+ "shap": "0.54.1"
+}

@@ -1,0 +1,121 @@
+name,outcome,rank,original_line,score,line,families,meets_criterion,boilerplate_kind,is_boiler,k0,k1
+org.apache.tools.ant.taskdefs.optional.ssh.Scp,TP,1,47,0.0335328092966746,private static final String[] TO_ATTRS = {,,False,declaration or signature,True,decl,decl
+org.apache.tools.ant.taskdefs.optional.ssh.Scp,TP,2,44,0.030712852454079,private static final String[] FROM_ATTRS = {,,False,declaration or signature,True,decl,decl
+org.apache.tools.ant.taskdefs.optional.ssh.Scp,TP,3,45,0.0264127409263026,"""file"", ""localfile"", ""remotefile"" };",,False,other,False,other,other
+org.apache.tools.ant.taskdefs.VerifyJar,TP,1,77,0.0249517281169948,if (!hasJar && !hasResources()) {,branch/loop,True,other,False,other,other
+org.apache.tools.ant.taskdefs.VerifyJar,TP,2,108,-0.02139464266648,private void verifyOneJar(File jar) {,,False,declaration or signature,True,decl,decl
+org.apache.tools.ant.taskdefs.VerifyJar,TP,3,56,0.0155051176010954,private boolean certificates = false;,,False,other,False,other,decl
+org.apache.tools.ant.taskdefs.rmic.SunRmic,TP,1,80,0.0154409166888142,new Class [] {String[].class});,creation/call,True,other,False,other,other
+org.apache.tools.ant.taskdefs.rmic.SunRmic,TP,2,79,-0.0151650513439687,"Method doRmic = c.getMethod(""compile"",",creation/call,True,other,False,other,other
+org.apache.tools.ant.taskdefs.rmic.SunRmic,TP,3,77,-0.0140752759484525,"Object rmic = cons.newInstance(new Object[] {logstr, ""rmic""});",creation/call,True,other,False,other,other
+org.apache.tools.ant.taskdefs.AbstractCvsTask,TP,1,51,0.019518470376109,private static final int MAXIMUM_COMRESSION_LEVEL = 9;,,False,other,False,other,decl
+org.apache.tools.ant.taskdefs.AbstractCvsTask,TP,2,56,0.0192391688205661,private Vector vecCommandlines = new Vector();,creation/call,True,other,False,other,decl
+org.apache.tools.ant.taskdefs.AbstractCvsTask,TP,3,98,0.0181380852086779,private int compression = 0;,,False,other,False,other,decl
+org.apache.tools.ant.taskdefs.LoadProperties,TP,1,144,-0.0232439234058129,},,False,braces only,True,braces,braces
+org.apache.tools.ant.taskdefs.LoadProperties,TP,2,123,-0.021530193463077,((JavaResource) src).setClasspathRef(r);,creation/call,True,other,False,other,other
+org.apache.tools.ant.taskdefs.LoadProperties,TP,3,161,0.0177969391742307,instream = new InputStreamReader(bis);,creation/call,True,other,False,other,other
+org.apache.tools.ant.taskdefs.SubAnt,TP,1,71,0.0314584527164697,private File genericantfile = null;,,False,other,False,other,decl
+org.apache.tools.ant.taskdefs.SubAnt,TP,2,70,0.025932731582517,"private String antfile = ""build.xml"";",,False,other,False,other,decl
+org.apache.tools.ant.taskdefs.SubAnt,TP,3,74,0.025002119470049,private boolean inheritRefs = false;,,False,other,False,other,decl
+org.apache.tools.ant.UnknownElement,TP,1,62,0.029056694298746,private List children = null;,,False,other,False,other,decl
+org.apache.tools.ant.UnknownElement,TP,2,47,0.0283849198108902,"private String namespace = """";",,False,other,False,other,decl
+org.apache.tools.ant.UnknownElement,TP,3,57,0.0196514415831001,private Object realThing;,,False,declaration or signature,True,decl,decl
+org.apache.tools.ant.types.Commandline,TP,1,165,0.0139575067020626,public String[] getParts() {,,False,declaration or signature,True,decl,decl
+org.apache.tools.ant.types.Commandline,TP,2,57,0.0124348370371845,"private static final boolean IS_WIN_9X = Os.isFamily(""win9x"");",creation/call,True,other,False,other,decl
+org.apache.tools.ant.types.Commandline,TP,3,86,-0.011379389508949,for (int i = 1; i < tmp.length; i++) {,branch/loop,True,other,False,other,other
+org.apache.tools.bzip2.CBZip2InputStream,TP,1,109,0.0192370279896722,"private int storedBlockCRC, storedCombinedCRC;",,False,declaration or signature,True,decl,decl
+org.apache.tools.bzip2.CBZip2InputStream,TP,2,107,0.0159941968617592,private int currentState = START_BLOCK_STATE;,,False,other,False,other,decl
+org.apache.tools.bzip2.CBZip2InputStream,TP,3,46,0.0152728170311699,public class CBZip2InputStream extends InputStream implements BZip2Constants {,,False,declaration or signature,True,decl,decl
+org.apache.tools.tar.TarEntry,TP,1,99,0.0193280300535705,private byte linkFlag;,,False,declaration or signature,True,decl,decl
+org.apache.tools.tar.TarEntry,TP,2,90,0.0165305258706212,private int groupId;,,False,declaration or signature,True,decl,decl
+org.apache.tools.tar.TarEntry,TP,3,108,0.0162869466041835,private StringBuffer userName;,,False,declaration or signature,True,decl,decl
+org.apache.tools.ant.types.resources.selectors.Date,FP,1,43,0.0335029680013226,private Long millis = null;,,False,other,False,other,decl
+org.apache.tools.ant.types.resources.selectors.Date,FP,2,45,0.0286688789243484,private String pattern = null;,,False,other,False,other,decl
+org.apache.tools.ant.types.resources.selectors.Date,FP,3,46,0.028001203164458,private TimeComparison when = TimeComparison.EQUAL;,,False,other,False,other,decl
+org.apache.tools.ant.taskdefs.CopyPath,FP,1,53,0.033557896794457,private static final FileUtils FILE_UTILS = FileUtils.getFileUtils();,creation/call,True,other,False,other,decl
+org.apache.tools.ant.taskdefs.CopyPath,FP,2,58,0.0208063589301456,private Path path;,,False,declaration or signature,True,decl,decl
+org.apache.tools.ant.taskdefs.CopyPath,FP,3,50,0.0176740395986269,"public static final String ERROR_NO_MAPPER = ""No mapper specified"";",,False,other,False,other,decl
+org.apache.tools.ant.types.XMLCatalog,FP,1,128,0.0239680205690948,private Vector elements = new Vector();,creation/call,True,other,False,other,decl
+org.apache.tools.ant.types.XMLCatalog,FP,2,123,0.0158006487374002,private static final FileUtils FILE_UTILS = FileUtils.getFileUtils();,creation/call,True,other,False,other,decl
+org.apache.tools.ant.types.XMLCatalog,FP,3,146,0.0150942631486176,"= ""org.apache.tools.ant.types.resolver.ApacheCatalogResolver"";",,False,other,False,other,other
+org.apache.tools.ant.filters.LineContains,FP,1,65,0.036603440841039,private String line = null;,,False,other,False,other,decl
+org.apache.tools.ant.filters.LineContains,FP,2,58,0.0249712051102711,private Vector contains = new Vector();,creation/call,True,other,False,other,decl
+org.apache.tools.ant.filters.LineContains,FP,3,55,0.0196019920720768,"private static final String NEGATE_KEY = ""negate"";",,False,other,False,other,decl
+org.apache.tools.ant.taskdefs.optional.dotnet.Ilasm,FP,1,85,0.0170161142013967,"protected static final String exe_title = ""ilasm"";",,False,other,False,other,decl
+org.apache.tools.ant.taskdefs.optional.dotnet.Ilasm,FP,2,75,0.0153278106829533,"protected static final String file_ext = ""il"";",,False,other,False,other,decl
+org.apache.tools.ant.taskdefs.optional.dotnet.Ilasm,FP,3,135,0.0142710047950828,protected Vector referenceFilesets = new Vector();,creation/call,True,other,False,other,decl
+org.apache.tools.ant.taskdefs.optional.extension.JarLibManifestTask,FP,1,72,0.0285029125632718,private final ArrayList dependencies = new ArrayList();,creation/call,True,other,False,other,decl
+org.apache.tools.ant.taskdefs.optional.extension.JarLibManifestTask,FP,2,78,0.0274342597695067,private final ArrayList optionals = new ArrayList();,creation/call,True,other,False,other,decl
+org.apache.tools.ant.taskdefs.optional.extension.JarLibManifestTask,FP,3,84,0.0242682740183385,private final ArrayList extraAttributes = new ArrayList();,creation/call,True,other,False,other,decl
+org.apache.tools.ant.taskdefs.optional.extension.JarLibAvailableTask,FP,1,123,0.0157984136331979,for (int i = 0; i < extensions.length; i++) {,branch/loop,True,other,False,other,other
+org.apache.tools.ant.taskdefs.optional.extension.JarLibAvailableTask,FP,2,125,0.0139944238422203,if (extension.isCompatibleWith(test)) {,branch/loop;creation/call,True,other,False,other,other
+org.apache.tools.ant.taskdefs.optional.extension.JarLibAvailableTask,FP,3,115,0.0138014019766773,if (extension.isCompatibleWith(test)) {,branch/loop;creation/call,True,other,False,other,other
+org.apache.tools.ant.taskdefs.optional.jsp.WLJspc,FP,1,100,0.020579083367698,private Vector filesToDo = new Vector();,creation/call,True,other,False,other,decl
+org.apache.tools.ant.taskdefs.optional.jsp.WLJspc,FP,2,142,-0.0204212458333044,"helperTask.setClassname(""weblogic.jspc"");",creation/call,True,other,False,other,other
+org.apache.tools.ant.taskdefs.optional.jsp.WLJspc,FP,3,133,0.0180844279627005,compileClasspath = compileClasspath.concatSystemClasspath();,creation/call,True,other,False,other,other
+org.apache.tools.ant.PathTokenizer,FP,1,110,-0.0172167974635071,if (token.length() == 1 && Character.isLetter(token.charAt(0)),branch/loop;creation/call,True,other,False,other,other
+org.apache.tools.ant.PathTokenizer,FP,2,134,0.0168570039397189,if (tokenizer.hasMoreTokens()) {,branch/loop;creation/call,True,other,False,other,other
+org.apache.tools.ant.PathTokenizer,FP,3,116,-0.0160449677430423,"if (nextToken.startsWith(""\\"") || nextToken.startsWith(""/"")) {",branch/loop;creation/call,True,other,False,other,other
+org.apache.tools.ant.util.regexp.RegexpMatcherFactory,FP,1,102,-0.02278479479329,"static Throwable orCause(Throwable deflt, BuildException be, boolean ignoreCnfe) {",,False,declaration or signature,True,decl,decl
+org.apache.tools.ant.util.regexp.RegexpMatcherFactory,FP,2,86,-0.0185146637394967,} catch (BuildException be) {,exception,True,other,False,other,other
+org.apache.tools.ant.util.regexp.RegexpMatcherFactory,FP,3,85,-0.0131992003839872,"return createInstance(""org.apache.tools.ant.util.regexp.JakartaOroMatcher"");",,False,return,True,return,return
+org.apache.tools.ant.types.selectors.BaseSelectorContainer,FN,1,35,-0.0123888133888756,implements SelectorContainer {,,False,other,False,other,other
+org.apache.tools.ant.types.selectors.BaseSelectorContainer,FN,2,34,-0.0107651925947549,public abstract class BaseSelectorContainer extends BaseSelector,,False,other,False,other,decl
+org.apache.tools.ant.types.selectors.BaseSelectorContainer,FN,3,108,-0.0105181923165714,selectorsList.addElement(selector);,creation/call,True,other,False,other,other
+org.apache.tools.zip.UnrecognizedExtraField,FN,1,134,-0.03199729324985,"System.arraycopy(data, offset, tmp, 0, length);",creation/call,True,other,False,other,other
+org.apache.tools.zip.UnrecognizedExtraField,FN,2,99,-0.0226439223537347,public void setCentralDirectoryData(byte[] data) {,,False,declaration or signature,True,decl,decl
+org.apache.tools.zip.UnrecognizedExtraField,FN,3,135,-0.0189369769859374,setLocalFileDataData(tmp);,,False,other,False,other,other
+org.apache.tools.zip.ExtraFieldUtils,FN,1,75,-0.026022805053822,public static ZipExtraField createExtraField(ZipShort headerId),,False,other,False,other,decl
+org.apache.tools.zip.ExtraFieldUtils,FN,2,82,-0.0159906691612567,u.setHeaderId(headerId);,creation/call,True,other,False,other,other
+org.apache.tools.zip.ExtraFieldUtils,FN,3,53,-0.0151677426687335,public static void register(Class c) {,,False,declaration or signature,True,decl,decl
+org.apache.tools.ant.taskdefs.condition.IsReference,FN,1,73,-0.048343739502966,(Class) getProject().getDataTypeDefinitions().get(type);,creation/call,True,other,False,other,other
+org.apache.tools.ant.taskdefs.condition.IsReference,FN,2,87,-0.0380633901804685,},,False,braces only,True,braces,braces
+org.apache.tools.ant.taskdefs.condition.IsReference,FN,3,50,-0.0306951991683389,public void setType(String type) {,,False,declaration or signature,True,decl,decl
+org.apache.tools.ant.taskdefs.EchoXML,FN,1,91,-0.0461544153125335,},,False,braces only,True,braces,braces
+org.apache.tools.ant.taskdefs.EchoXML,FN,2,77,-0.0373305572332281,"os = new LogOutputStream(this, Project.MSG_INFO);",creation/call,True,other,False,other,other
+org.apache.tools.ant.taskdefs.EchoXML,FN,3,89,-0.0349474043108611,FileUtils.close(os);,creation/call,True,other,False,other,other
+org.apache.tools.ant.util.RegexpPatternMapper,FN,1,117,0.0129338815672526,return new String[] {replaceReferences(sourceFileName)};,creation/call,True,return,True,return,return
+org.apache.tools.ant.util.RegexpPatternMapper,FN,2,114,0.0099075434648822,"|| !reg.matches(sourceFileName, regexpOptions)) {",branch/loop;creation/call,True,other,False,other,other
+org.apache.tools.ant.util.RegexpPatternMapper,FN,3,108,-0.0093017781145257,if (handleDirSep) {,branch/loop,True,other,False,other,other
+org.apache.tools.ant.taskdefs.Untar,FN,1,146,-0.0337912479549425,"log(""expand complete"", Project.MSG_VERBOSE);",,False,other,False,other,other
+org.apache.tools.ant.taskdefs.Untar,FN,2,119,-0.0164045190048738,"expandStream(srcR.getName(), i, dir);",creation/call,True,other,False,other,other
+org.apache.tools.ant.taskdefs.Untar,FN,3,95,-0.0130849946729009,"protected void expandFile(FileUtils fileUtils, File srcF, File dir) {",,False,declaration or signature,True,decl,decl
+org.apache.tools.ant.taskdefs.Sync,FN,1,117,-0.0316795345620155,"log(""PASS#2: Removing orphan files from "" + toDir, Project.MSG_DEBUG);",,False,other,False,other,other
+org.apache.tools.ant.taskdefs.Sync,FN,2,119,-0.0158921810914143,"logRemovedCount(removedFileCount[0], ""dangling director"", ""y"", ""ies"");",,False,other,False,other,other
+org.apache.tools.ant.taskdefs.Sync,FN,3,81,-0.0139622700375558,private void configureTask(Task helper) {,,False,declaration or signature,True,decl,decl
+org.apache.tools.ant.util.Watchdog,FN,1,83,-0.0294054700143766,((TimeoutObserver) e.nextElement()).timeoutOccured(this);,creation/call,True,other,False,other,other
+org.apache.tools.ant.util.Watchdog,FN,2,71,-0.0255139917914213,public void removeTimeoutObserver(TimeoutObserver to) {,,False,declaration or signature,True,decl,decl
+org.apache.tools.ant.util.Watchdog,FN,3,93,-0.021581851248453,t.setDaemon(true);,creation/call,True,other,False,other,other
+org.apache.tools.ant.taskdefs.Unpack,FN,1,96,-0.0231070816439266,},,False,braces only,True,braces,braces
+org.apache.tools.ant.taskdefs.Unpack,FN,2,97,-0.0201388867339119,srcResource = src;,,False,other,False,other,other
+org.apache.tools.ant.taskdefs.Unpack,FN,3,84,-0.019554066608522,public void setSrcResource(Resource src) {,,False,declaration or signature,True,decl,decl
+org.apache.tools.ant.util.LazyHashtable,TN,1,95,-0.0382806622103023,public boolean containsKey(Object value) {,,False,declaration or signature,True,decl,decl
+org.apache.tools.ant.util.LazyHashtable,TN,2,116,-0.0378163646673783,},,False,braces only,True,braces,braces
+org.apache.tools.ant.util.LazyHashtable,TN,3,31,-0.0284882936754175,public class LazyHashtable extends Hashtable {,,False,declaration or signature,True,decl,decl
+org.apache.tools.ant.types.resources.selectors.Name,TN,1,74,-0.0730905319937597,"return s.equals(n) ? false : SelectorUtils.match(pattern, s, cs);",branch/loop;creation/call,True,return,True,return,return
+org.apache.tools.ant.types.resources.selectors.Name,TN,2,51,-0.0470248439017108,public void setCaseSensitive(boolean b) {,,False,declaration or signature,True,decl,decl
+org.apache.tools.ant.types.resources.selectors.Name,TN,3,68,-0.0441306979732851,public boolean isSelected(Resource r) {,,False,declaration or signature,True,decl,decl
+org.apache.tools.ant.taskdefs.CVSPass,TN,1,56,-0.02333135010627,"36, 121, 117, 104, 101, 100, 69, 73, 99, 63, 94, 93, 39, 37, 61, 48,",,False,other,False,other,other
+org.apache.tools.ant.taskdefs.CVSPass,TN,2,46,0.0232821952959056,private String password = null;,,False,other,False,other,decl
+org.apache.tools.ant.taskdefs.CVSPass,TN,3,58,-0.020565534192118,"225, 216, 187, 166, 229, 189, 222, 188, 141, 249, 148, 200, 184, 136, 248, 190,",,False,other,False,other,other
+org.apache.tools.ant.taskdefs.optional.perforce.P4Delete,TN,1,63,-0.1097404253669083,"execP4Command(""-s delete "" + P4CmdOpts + "" "" + P4View, new SimpleP4OutputHandler(this));",creation/call,True,other,False,other,other
+org.apache.tools.ant.taskdefs.optional.perforce.P4Delete,TN,2,48,-0.0479897017163845,public void setChange(String change) {,,False,declaration or signature,True,decl,decl
+org.apache.tools.ant.taskdefs.optional.perforce.P4Delete,TN,3,61,-0.039352826483082,"throw new BuildException(""No view specified to delete"");",exception;creation/call,True,other,False,other,other
+org.apache.tools.ant.taskdefs.optional.native2ascii.SunNative2Ascii,TN,1,60,-0.0402314530775335,new Object[] {cmd.getArguments()}),creation/call,True,other,False,other,other
+org.apache.tools.ant.taskdefs.optional.native2ascii.SunNative2Ascii,TN,2,67,-0.0380338696884248,"throw new BuildException(""Error starting Sun's native2ascii: "", ex);",exception;creation/call,True,other,False,other,other
+org.apache.tools.ant.taskdefs.optional.native2ascii.SunNative2Ascii,TN,3,53,-0.0322319081732752,"Method convert = n2aMain.getMethod(""convert"", param);",creation/call,True,other,False,other,other
+org.apache.tools.ant.taskdefs.ExecuteWatchdog,TN,1,94,-0.0321298070847614,this.caught = null;,,False,other,False,other,other
+org.apache.tools.ant.taskdefs.ExecuteWatchdog,TN,2,92,-0.0222837053811965,"throw new IllegalStateException(""Already running."");",exception;creation/call,True,other,False,other,other
+org.apache.tools.ant.taskdefs.ExecuteWatchdog,TN,3,129,-0.0203485028864019,} catch (Exception e) {,exception,True,other,False,other,other
+org.apache.tools.ant.taskdefs.Echo,TN,1,73,-0.0351664264786444,"out.write(message, 0, message.length());",creation/call,True,other,False,other,other
+org.apache.tools.ant.taskdefs.Echo,TN,2,71,-0.029439495133637,"new FileOutputStream(filename, append), encoding));",creation/call,True,other,False,other,other
+org.apache.tools.ant.taskdefs.Echo,TN,3,87,-0.0219578743490043,public void setMessage(String msg) {,,False,declaration or signature,True,decl,decl
+org.apache.tools.ant.taskdefs.optional.depend.constantpool.FloatCPInfo,TN,1,42,-0.0586718363130265,public void read(DataInputStream cpStream) throws IOException {,exception,True,declaration or signature,True,decl,decl
+org.apache.tools.ant.taskdefs.optional.depend.constantpool.FloatCPInfo,TN,2,43,-0.058129948963012,setValue(new Float(cpStream.readFloat()));,creation/call,True,other,False,other,other
+org.apache.tools.ant.taskdefs.optional.depend.constantpool.FloatCPInfo,TN,3,27,-0.0544229196218241,public class FloatCPInfo extends ConstantCPInfo {,,False,declaration or signature,True,decl,decl
+org.apache.tools.ant.types.resources.selectors.Not,TN,1,42,-0.0584285887307487,},,False,braces only,True,braces,braces
+org.apache.tools.ant.types.resources.selectors.Not,TN,2,40,-0.0566733793669199,public Not(ResourceSelector s) {,,False,declaration or signature,True,decl,decl
+org.apache.tools.ant.types.resources.selectors.Not,TN,3,62,-0.0372047551427012,public boolean isSelected(Resource r) {,,False,declaration or signature,True,decl,decl
+org.apache.tools.ant.taskdefs.optional.junit.JUnitTaskMirror,TN,1,187,-0.0303115053102374,},,False,braces only,True,braces,braces
+org.apache.tools.ant.taskdefs.optional.junit.JUnitTaskMirror,TN,2,94,-0.0251853419153712,void setWithOutAndErr(boolean value);,,False,other,False,other,other
+org.apache.tools.ant.taskdefs.optional.junit.JUnitTaskMirror,TN,3,66,-0.0235622468890417,"JUnitTestRunnerMirror newJUnitTestRunner(JUnitTest test, boolean haltOnError,",,False,other,False,other,other
