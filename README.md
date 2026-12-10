@@ -28,4 +28,4 @@ The configuration file `full/config_used.json` records PyTorch 2.14.1 (CUDA 13.0
 
 ## Citation
 
-Azym, A. (2026). *Code and outputs for "Explainable software defect prediction using SHAP and a fine-tuned CodeBERT model"* [Data set and software]. Zenodo. DOI: to be added after the release is archived.
+Azym, A. (2026). *Code and outputs for "Explainable software defect prediction using SHAP and a fine-tuned CodeBERT model"* [Data set and software]. Zenodo. DOI: [to be added after the release is archived](https://doi.org/10.5281/zenodo.25059228).
